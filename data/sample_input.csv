@@ -1,0 +1,12 @@
+id,name,email,age,salary,department,hire_date,status
+1,Alice Johnson,alice@example.com,32,85000,Engineering,2021-03-15,active
+2,Bob Smith,bob@example.com,45,92000,Marketing,2019-07-22,active
+3,Carol White,,28,67000,Sales,2022-01-10,active
+4,Dave Brown,dave@example.com,51,115000,Engineering,2017-11-05,inactive
+5,Eve Davis,eve@example.com,-5,78000,HR,2023-06-30,active
+6,Frank Miller,frank@example.com,39,INVALID,Finance,2020-09-14,active
+7,Grace Wilson,grace@example.com,44,95000,Engineering,2018-04-28,active
+8,Hank Moore,hank@example.com,29,72000,Sales,,active
+9,Ivy Taylor,ivy@example.com,36,88000,Marketing,2021-12-01,active
+10,Jack Anderson,jack@example.com,28,71000,HR,2023-03-19,active
+1,Alice Johnson,alice@example.com,32,85000,Engineering,2021-03-15,active

@@ -1,0 +1,7 @@
+id,name,email,age,salary,department,hire_date,status,salary_band
+1,Alice Johnson,alice@example.com,32,85000.0,Engineering,2021-03-15,active,mid
+2,Bob Smith,bob@example.com,45,92000.0,Marketing,2019-07-22,active,mid
+4,Dave Brown,dave@example.com,51,115000.0,Engineering,2017-11-05,inactive,senior
+7,Grace Wilson,grace@example.com,44,95000.0,Engineering,2018-04-28,active,mid
+9,Ivy Taylor,ivy@example.com,36,88000.0,Marketing,2021-12-01,active,mid
+10,Jack Anderson,jack@example.com,28,71000.0,HR,2023-03-19,active,junior
